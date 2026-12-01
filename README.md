@@ -20,7 +20,7 @@ Berbeda dengan Tugas 1, website kali ini dibangun dengan **arsitektur terpisah**
 | [D](#bagian-d--deployment-dan-domain) | Deployment dan **domain wajib** untuk frontend | 20 |
 | [E](#yang-dikumpulkan) | Dokumentasi, video demo, dan **presentasi di kelas** | 15 |
 
-Kerjakan berurutan: A dulu sampai API berjalan di laptop, lalu B, lalu C dan D. **Daftarkan domain sejak pekan pertama**, karena verifikasi domain bisa memakan waktu beberapa hari.
+Kerjakan berurutan: A dulu sampai API berjalan di laptop, lalu B, lalu C dan D. **Daftarkan domain sejak pekan pertama**, karena verifikasi domain bisa memakan waktu beberapa hari. **Presentasi di kelas** meskipun bobotnya tidak besar, tetapi **menjadi syarat wajib** mendapatkan nilai keseluruhan.
 
 ## Teknologi wajib
 
@@ -347,8 +347,7 @@ Jika berdua, **setiap anggota wajib berbicara**, dan dosen dapat bertanya kepada
 
 Syarat bonus **PRM/AUM setuju memakai website**:
 - bukti persetujuan dari pengurus (surat bertanda tangan, atau pesan dari kontak resmi), dengan **kontak pengurus yang dapat dikonfirmasi dosen**;
-- **dokumen serah terima** di repo, berisi: akun admin yang diserahkan, siapa pemilik akun hosting/database/domain, perkiraan biaya per tahun (domain, hosting), dan cara backup data;
-- **panduan admin** 1–2 halaman untuk pengurus (cara menambah berita, membaca pesan, dsb.).
+
 
 Untuk bonus domain resmi: domain harus **didaftarkan atas nama PRM/AUM** (bukan atas nama mahasiswa) dan dipilih atau disetujui pengurus. Jika AUM sudah punya domain, memasang website di domain atau subdomain resminya juga dihitung.
 
