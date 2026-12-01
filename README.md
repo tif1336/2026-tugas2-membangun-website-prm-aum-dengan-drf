@@ -313,7 +313,7 @@ Setiap kelompok mempresentasikan hasilnya di kelas pada **pekan ke-14, 29 Desemb
 - arsitektur: FE, API, database, object storage, domain/DNS, dan alasan memilih platform;
 - kendala terbesar dan cara mengatasinya.
 
-Jika berdua, **setiap anggota wajib berbicara**, dan dosen dapat bertanya kepada anggota mana pun tentang bagian mana pun dari kode. Anggota yang tidak hadir tanpa alasan sah tidak mendapat nilai presentasi.
+Presentasi adalah **syarat wajib** untuk mendapatkan nilai tugas ini: mahasiswa yang tidak hadir presentasi tanpa alasan sah **tidak mendapat nilai Tugas 2 sama sekali**, bukan hanya kehilangan poin presentasi. Jika berdua, **setiap anggota wajib berbicara**, dan dosen dapat bertanya kepada anggota mana pun tentang bagian mana pun dari kode.
 
 ## Rubrik penilaian
 
@@ -345,9 +345,7 @@ Jika berdua, **setiap anggota wajib berbicara**, dan dosen dapat bertanya kepada
 | **PRM/AUM setuju memakai website Anda** (syarat di bawah) | +5 |
 | Website dipakai di **domain resmi atas nama PRM/AUM** (mis. domain `.or.id` atau `.sch.id` milik organisasi), dengan HTTPS | +3 |
 
-Syarat bonus **PRM/AUM setuju memakai website**:
-- bukti persetujuan dari pengurus (surat bertanda tangan, atau pesan dari kontak resmi), dengan **kontak pengurus yang dapat dikonfirmasi dosen**;
-
+Syarat bonus **PRM/AUM setuju memakai website**: bukti persetujuan dari pengurus (surat bertanda tangan, atau pesan dari kontak resmi), dengan **kontak pengurus yang dapat dikonfirmasi dosen**.
 
 Untuk bonus domain resmi: domain harus **didaftarkan atas nama PRM/AUM** (bukan atas nama mahasiswa) dan dipilih atau disetujui pengurus. Jika AUM sudah punya domain, memasang website di domain atau subdomain resminya juga dihitung.
 
@@ -363,6 +361,7 @@ Untuk bonus domain resmi: domain harus **didaftarkan atas nama PRM/AUM** (bukan 
 | Keterangan "tugas kuliah, bukan website resmi" (atau penggantinya yang disetujui pengurus) atau atribusi logo/foto tidak ada | −5 |
 | Domain tidak aktif saat penilaian | komponen **D. Domain & HTTPS** bernilai 0 |
 | Anggota tanpa commit atau kontribusi yang tercatat | nilai anggota tersebut dikurangi, sesuai pertimbangan dosen |
+| Tidak hadir presentasi tanpa alasan sah | nilai Tugas 2 mahasiswa tersebut = 0 |
 | Terlambat | sesuai kebijakan mata kuliah |
 | Kode sama dengan kelompok lain (di luar kode Tugas 1 yang sudah dicantumkan) | nilai 0 untuk semua kelompok yang terlibat |
 
